@@ -1,16 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My GitHub Pages Site</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ron Goldman</title>
+  <meta name="description" content="Ron Goldman: student at Tel Aviv University in computer science, electrical engineering and mathematics. Research in circuit lower bounds, teaching, course notes.">
+  <style>
+    :root {
+      --bg: #fdfcfa; --fg: #1d1d1f; --muted: #5f6368; --rule: #e3e1dc; --link: #1a5fb4;
+      --serif: "Charter", "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #16171a; --fg: #e8e6e3; --muted: #a0a4ab; --rule: #2e3036; --link: #8ab4f8; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 18px/1.6 var(--serif); }
+    main { max-width: 42rem; margin: 0 auto; padding: 4rem 1.5rem 3rem; }
+    h1 { font-size: 2.1rem; font-weight: 600; margin: 0 0 .25rem; letter-spacing: -.01em; }
+    .tagline { color: var(--muted); margin: 0 0 1.25rem; font-family: var(--sans); font-size: .95rem; }
+    nav { font-family: var(--sans); font-size: .9rem; display: flex; gap: 1.25rem; flex-wrap: wrap; }
+    h2 {
+      font-family: var(--sans); font-size: .78rem; font-weight: 600; letter-spacing: .12em;
+      text-transform: uppercase; color: var(--muted);
+      margin: 3rem 0 1rem; padding-bottom: .4rem; border-bottom: 1px solid var(--rule);
+    }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    p { margin: 0 0 1rem; }
+    .item { margin: 0 0 1.4rem; }
+    .item .title { font-weight: 600; }
+    .meta { color: var(--muted); font-size: .92rem; }
+    .links { font-family: var(--sans); font-size: .85rem; }
+    .links a + a::before { content: "·"; color: var(--muted); margin: 0 .5rem; display: inline-block; }
+    ul { padding-left: 1.2rem; margin: 0; }
+    li { margin: 0 0 .4rem; }
+    footer { margin-top: 4rem; color: var(--muted); font-family: var(--sans); font-size: .8rem; }
+  </style>
 </head>
 <body>
-  <h1>Welcome to my GitHub Pages!</h1>
-  <p>This is served from <code>your-username.github.io</code>.</p>
-  <h2>Papers</h2>
-  <ul>
-    <li><a href="https://github.com/goldmanron/transferring-lower-bounds">Transferring algebraic circuit lower bounds to the average case and the Boolean cube</a> (preprint, December 2026, <a href="https://github.com/goldmanron/transferring-lower-bounds/blob/main/paper.pdf">PDF</a>)</li>
-  </ul>
+<main>
+  <header>
+    <h1>Ron Goldman</h1>
+    <p class="tagline">Tel Aviv University · computer science, electrical engineering and mathematics</p>
+    <nav>
+      <a href="#research">Research</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#notes">Course notes</a>
+      <a href="https://github.com/goldmanron">GitHub</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>About</h2>
+    <p>I study computer science, electrical engineering and mathematics at Tel Aviv University. My interests are computational complexity, in particular lower bounds for algebraic and Boolean circuits, and cryptography.</p>
+    <p>I teach as a teaching assistant, and I write open course notes for the courses I take.</p>
+  </section>
+
+  <section id="research">
+    <h2>Research</h2>
+    <div class="item">
+      <div class="title">Transferring algebraic circuit lower bounds to the average case and the Boolean cube</div>
+      <div class="meta">Preprint, December 2026</div>
+      <p class="meta">Formal lower bounds for arithmetic circuits carry over to circuits that agree with the target only on a set of points, such as a large fraction of a grid or the Boolean cube, when degree or structure prevents the circuit from hiding extra terms. Over F<sub>2</sub> this gives an AND-depth separation for a promise problem in AC<sup>0</sup> and a ⊕P language that needs size n<sup>Ω((log n)<sup>1/12</sup>)</sup> at its least possible output degree.</p>
+      <div class="links">
+        <a href="https://github.com/goldmanron/transferring-lower-bounds/blob/main/paper.pdf">PDF</a><a href="https://github.com/goldmanron/transferring-lower-bounds/blob/main/paper.tex">LaTeX</a><a href="https://github.com/goldmanron/transferring-lower-bounds">Repository</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="teaching">
+    <h2>Teaching</h2>
+    <p>Teaching assistant at Tel Aviv University, fall semester 2026/27:</p>
+    <ul>
+      <li>Linear Algebra for Electrical Engineering (0509-1724)</li>
+      <li>Complex Functions (0509-2844)</li>
+    </ul>
+  </section>
+
+  <section id="notes">
+    <h2>Course notes</h2>
+    <div class="item">
+      <div class="title"><a href="https://goldmanron.github.io/summaries/">Summaries and notes</a> <span class="meta">(Hebrew)</span></div>
+      <p class="meta">Summaries of courses I took at Tel Aviv University in mathematics, discrete mathematics, computability and complexity, algorithms, computer systems and cryptography. Each summary collects the definitions, theorems, proofs and algorithms of the lectures and recitations in one PDF.</p>
+      <div class="links"><a href="https://goldmanron.github.io/summaries/">Website</a><a href="https://github.com/goldmanron/summaries">Repository</a></div>
+    </div>
+  </section>
+
+  <footer>© 2026 Ron Goldman</footer>
+</main>
 </body>
 </html>
